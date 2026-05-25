@@ -1,0 +1,42 @@
+# Python 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# Python 缓存和构建产物
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# 本地运行产物
+output/
+downloads/
+*.log
+
+# 浏览器登录态和抓取过程数据
+chrome_profile/
+browser_data/
+playwright-report/
+test-results/
+
+# 本机 GUI 配置
+gui_settings.json
+
+# IDE / 系统文件
+.idea/
+.vscode/
+*.code-workspace
+Thumbs.db
+Desktop.ini
